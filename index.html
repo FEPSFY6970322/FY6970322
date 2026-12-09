@@ -202,7 +202,7 @@ widespread usage more difficult.
 <hr>
 
 <h3 id="Conclusion">Conclusion</h3>
-<pre class="ex1">
+<pre class="ex1" id="Conclusion_InText">
 Overall pyrolysis remains underused because its potential advantages having significant economic, environmental and technological limitations. Inconsistent feedstock quality, high
 investment, difficulties scaling up industrial facilities and need for further research and treatment of products, contributing to its limited adoption. Despite that, pyrolysis still offers
 high-potential, especially processing certain waste materials that are hard to manage using conventional recycling methods. Improving reactor design, waste preparation and energy
@@ -307,8 +307,9 @@ Waste Management, 176, pp. 105–116. Available at: https://doi.org/10.1016/j.wa
     const EnvironmentCount = displayWordCount("Environmental_InText");
     const TechnologicalCount = displayWordCount("Technological_InText");
     const CompetitionCount = displayWordCount("Competition_InText");
+    const ConclusionCount = displayWordCount("Conclusion_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + EconomicCount + EnvironmentCount + TechnologicalCount + CompetitionCount;
+    const totalWordCount = IntroductionCount + EconomicCount + EnvironmentCount + TechnologicalCount + CompetitionCount + ConclusionCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
