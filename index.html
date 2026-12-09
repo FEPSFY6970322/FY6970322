@@ -303,12 +303,12 @@ Waste Management, 176, pp. 105–116. Available at: https://doi.org/10.1016/j.wa
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Economic_InText");
-    const AnalysisCount = displayWordCount("Environmental_InText");
-    const AnalysisCount = displayWordCount("Technological_InText");
-    const AnalysisCount = displayWordCount("Competition_InText");
+    const EconomicCount = displayWordCount("Economic_InText");
+    const EnvironmentCount = displayWordCount("Environmental_InText");
+    const TechnologicalCount = displayWordCount("Technological_InText");
+    const CompetitionCount = displayWordCount("Competition_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount + EconomicCount + EnvironmentCount + TechnologicalCount + CompetitionCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
