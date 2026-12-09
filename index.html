@@ -123,7 +123,7 @@ still produce less money than other processes making it less viable as crude oil
 
 <h3 id="Environmental-concerns">Environmental concerns</h3>
   
-<pre class="ex1">
+<pre class="ex1" id="Environmental_InText">
 Despite its potential environmental benefits, pyrolysis is not without its own environmental side effects. Pyrolysis would require high temperatures which would demand high amounts of energy
 to allow for thermal decomposition. If the energy comes from fossil fuels some of the environmental advantages would be reduced. Furthermore, Pyrolysis can generate unwanted gas and
 pollutants, especially when feedstock contains contaminants or the procedure is not controlled effectively, these byproducts require appropriate treatment which increases costs and
@@ -177,7 +177,7 @@ recycling (Arielle, Nalume and Gilbert, 2024).
   
   
 <h3 id="Technological-challenges">Technological challenges</h3>
-<pre class="ex1">
+<pre class="ex1" id="Technological_InText">
 Although Pyrolysis has been demonstrated in laboratory experiments and in small scale facilities, scaling the process to handle much larger quantities results in additional difficulties.
 Some of which include, maintaining constant temperatures, controlling reaction conditions and making sure heat transfer is efficient, these become increasingly difficult as reactor size
 increases. Quality can also change depending on the materials being used and reactor operating conditions, reactor design. Industry’s must make sure to maintain their process to achieve
@@ -189,8 +189,7 @@ process of pyrolysis.
 </pre>
 
 <h3 id="Competition-from-alternative-technologies">Competition from alternative technologies</h3>
-  
-<pre class="ex1">
+<pre class="ex1" id="Competition_InText">
 Pyrolysis also faces competition from other more established waste management technologies. Incinerating, mechanical recycling and other thermal based conversion processes which already
 have existing infrastructure and commercial applications. For suitable plastic waste, Mechanical recycling is often preferred as it can preserve the original polymer allowing it to be
 manufactured into new products without needing to undergo chemical decomposition, this allows for a more direct material recovery. However mechanical recycling is less suitable for
@@ -304,7 +303,10 @@ Waste Management, 176, pp. 105–116. Available at: https://doi.org/10.1016/j.wa
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
+    const AnalysisCount = displayWordCount("Economic_InText");
+    const AnalysisCount = displayWordCount("Environmental_InText");
+    const AnalysisCount = displayWordCount("Technological_InText");
+    const AnalysisCount = displayWordCount("Competition_InText");
     // Calculate the sum of all selected sections
     const totalWordCount = IntroductionCount + AnalysisCount;
     // Display the total word count
